@@ -1,0 +1,13 @@
+{
+  "TaskName": "sounds",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 605.056,
+  "RecordingType": "continuous",
+  "TaskDescription": "Couples listened to infant and adult cry/laugh sounds and static noise (stimuli FC, FL, ICL, ICH, IL, S listed in the source README), either together in one room (acq-C) or separately; see the associated paper.",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport",
+  "NIRSPlacementScheme": "montage similar to the 10-20 system, over superior frontal gyrus, middle frontal gyrus, inferior frontal gyrus (see README)"
+}

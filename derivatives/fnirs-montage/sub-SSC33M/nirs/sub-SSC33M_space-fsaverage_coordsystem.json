@@ -1,0 +1,53 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T4: heuristic: undocumented frame, physical scale (LengthUnit cm); pose (a) native position (no rotation of the native axes before the fit; first pose with >= 50% of the optodes in the stated region families), rigid surface fit (ICP on the fsaverage scalp, rotation and translation only; median scalp distance 1.0 mm, as is 9.9 mm); stated families frontal, share 1.00 (no projection) [poses tried: (a) native position: ICP median scalp distance 1.0 mm, stated-region share 1.00; (b) sphere centre of the optodes at the head centre: ICP median scalp distance 1.6 mm, stated-region share 0.00; (d) native origin at the head centre: ICP median scalp distance 0.7 mm, stated-region share 0.67]",
+  "ProvenanceTier": "T4",
+  "Heuristic": true,
+  "MontageID": "m36e8e8fc9aa31855",
+  "MontageChannels": "montages/m36e8e8fc9aa31855_channels.tsv",
+  "RecordingsDescribed": 2,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-SSC33M/nirs/sub-SSC33M_optodes.tsv",
+  "SourceCoordsystemFile": "sub-SSC33M/nirs/sub-SSC33M_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-SSC24F/nirs/sub-SSC24F_task-sounds_acq-C_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": [
+    [
+      9.969785,
+      0.241262,
+      -0.738363,
+      0.659621
+    ],
+    [
+      0.480262,
+      5.556407,
+      8.300343,
+      6.226818
+    ],
+    [
+      0.61052,
+      -8.310724,
+      5.528031,
+      69.387894
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "TransformNote": "4x4 affine from the coordinates as stored in the SNIRF probe (T6: the source probe file), before LengthUnit, to fsaverage mm",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 26.645,
+    "median_mm": 31.121,
+    "frac_short": 0.0
+  },
+  "SdDistanceProvenance": "recording positions, LengthUnit cm",
+  "FitRMSmm": 1.0463470233046446,
+  "GeneratedBy": "geomd0_v29"
+}

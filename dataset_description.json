@@ -1,0 +1,39 @@
+{
+  "Name": "Replication Data for: Parenting Experience Facilitates Couple’s Brain-to-Brain Synchrony",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Esposito, Gianluca",
+    "Azhari, Atiqah"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.21979/n9/kf1jog",
+    "https://doi.org/10.1038/s41598-020-63596-2"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ef4cd3353d",
+      "CodeURL": "https://github.com/nemarDatasets/nm000710/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.21979/N9/KF1JOG",
+      "DOI": "10.21979/n9/kf1jog",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-020-63596-2).",
+  "EthicsApprovals": [
+    "All experimental protocols were approved by the ethics committee of the Psychology Programme of Nanyang Technological University, Singapore."
+  ],
+  "Funding": [
+    "Nanyang Technological University, NAP SUG 2015",
+    "Ministry of Education (MOE), ACR Tier 1",
+    "Nanyang Technological University Start-Up Grant, Undergraduate Research Experience on Campus (URECA) programme"
+  ],
+  "Version": "1.0.0"
+}

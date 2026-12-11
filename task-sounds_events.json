@@ -1,0 +1,35 @@
+{
+  "onset": {
+    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Units": "s"
+  },
+  "trial_type": {
+    "LongName": "Condition of the event",
+    "Description": "Condition name of the event, from the NIRx .hdr marker code of the source recording (authors' condition name where the release states one, else marker_<code>). Corrected on 11 Nov 2026: the previous labels condition_k were the column indices of the Homer .nirs s matrix, whose column order differs between recordings, and were replaced from the .hdr marker codes (column marker_code holds the code, s_column the previous index).",
+    "Levels": {
+      "marker_1": "NIRx .hdr marker code 1; no condition name is stated by the release",
+      "marker_2": "NIRx .hdr marker code 2; no condition name is stated by the release",
+      "marker_3": "NIRx .hdr marker code 3; no condition name is stated by the release",
+      "marker_4": "NIRx .hdr marker code 4; no condition name is stated by the release",
+      "marker_5": "NIRx .hdr marker code 5; no condition name is stated by the release",
+      "marker_6": "NIRx .hdr marker code 6; no condition name is stated by the release",
+      "marker_7": "NIRx .hdr marker code 7; no condition name is stated by the release",
+      "marker_8": "NIRx .hdr marker code 8; no condition name is stated by the release"
+    }
+  },
+  "value": {
+    "Description": "Stimulus amplitude / marker value as stored in the source file"
+  },
+  "marker_code": {
+    "LongName": "NIRx marker code",
+    "Description": "Trigger (marker) code of the event in the [Markers] table of the source NIRx .hdr file; added 11 Nov 2026 when trial_type was rebuilt from it."
+  },
+  "s_column": {
+    "LongName": "Previous s-matrix column",
+    "Description": "Column index k of the Homer .nirs s matrix that the previous trial_type condition_k named; the column order differs between recordings, so k is not a condition code (kept for traceability, 11 Nov 2026)."
+  }
+}
