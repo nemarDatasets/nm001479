@@ -1,0 +1,104 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Esposito, Gianluca": {
+      "orcid": "0000-0002-9442-0254",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Azhari, Atiqah": {
+      "orcid": "0000-0002-8809-5635",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21979/n9/kf1jog",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-020-63596-2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001479",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001479",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Nanyang Technological University, NAP SUG 2015"
+    },
+    {
+      "funder_name": "Ministry of Education (MOE), ACR Tier 1"
+    },
+    {
+      "funder_name": "Nanyang Technological University Start-Up Grant, Undergraduate Research Experience on Campus (URECA) programme"
+    },
+    {
+      "funder_name": "Nanyang Technological University",
+      "award_title": "NAP SUG 2015"
+    },
+    {
+      "funder_name": "Ministry of Education (MOE)",
+      "award_title": "ACR Tier 1"
+    }
+  ],
+  "title": "Replication Data for: Parenting Experience Facilitates Couple’s Brain-to-Brain Synchrony",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "155 MB (92 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains fNIRS hyperscanning recordings from co-parenting couples who listened to infant and adult vocalisations either together or separately. It supports investigation of brain-to-brain synchrony and the effect of parenting experience, and is a BIDS-NIRS (SNIRF) conversion of the public DR-NTU release. It includes 91 recordings from 46 participants, acquired with a NIRx NIRSport system.",
+  "methods_description": "Couples were recorded with NIRx NIRSport fNIRS devices (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while listening to infant and adult vocalisations and static noise. Conditions were together (devices in tandem hyperscanning mode) and separate. Homer .nirs raw intensity files were converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "brain-to-brain synchrony"
+    },
+    {
+      "term": "parenting"
+    },
+    {
+      "term": "co-parenting couples"
+    },
+    {
+      "term": "infant vocalisations"
+    }
+  ],
+  "source_hash": "3fab4cc541d3eb385e82e1872691afadc5e82b15aafecd7efc9024135beadfdb"
+}
