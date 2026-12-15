@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Replication Data for: Parenting Experience Facilitates Couple’s Brain-to-Brain Synchrony",
+  "description": "This dataset contains fNIRS hyperscanning recordings from co-parenting couples who listened to infant and adult vocalisations either together or separately. It supports investigation of brain-to-brain synchrony and the effect of parenting experience on neural coupling between spouses. Recordings were collected with a NIRx NIRSport system and converted to BIDS-NIRS (SNIRF) format from the original public release.",
+  "methods_description": "Dual-brain fNIRS hyperscanning was performed with NIRx NIRSport devices (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz). Couples listened to infant and adult vocalisations and static noise in Together and Separate conditions. Original Homer .nirs recordings were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Esposito, Gianluca": {
       "orcid": "0000-0002-9442-0254",
@@ -19,6 +24,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "brain-to-brain synchrony"
+    },
+    {
+      "term": "co-parenting"
+    },
+    {
+      "term": "parenting"
+    },
+    {
+      "term": "infant vocalisations"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.21979/n9/kf1jog",
@@ -60,14 +85,11 @@
       "award_title": "ACR Tier 1"
     }
   ],
-  "title": "Replication Data for: Parenting Experience Facilitates Couple’s Brain-to-Brain Synchrony",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "155 MB (92 files)"
   ],
@@ -77,28 +99,6 @@
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains fNIRS hyperscanning recordings from co-parenting couples who listened to infant and adult vocalisations either together or separately. It supports investigation of brain-to-brain synchrony and the effect of parenting experience, and is a BIDS-NIRS (SNIRF) conversion of the public DR-NTU release. It includes 91 recordings from 46 participants, acquired with a NIRx NIRSport system.",
-  "methods_description": "Couples were recorded with NIRx NIRSport fNIRS devices (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while listening to infant and adult vocalisations and static noise. Conditions were together (devices in tandem hyperscanning mode) and separate. Homer .nirs raw intensity files were converted to SNIRF without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "brain-to-brain synchrony"
-    },
-    {
-      "term": "parenting"
-    },
-    {
-      "term": "co-parenting couples"
-    },
-    {
-      "term": "infant vocalisations"
-    }
   ],
   "source_hash": "3fab4cc541d3eb385e82e1872691afadc5e82b15aafecd7efc9024135beadfdb"
 }
