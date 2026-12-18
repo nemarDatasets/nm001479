@@ -78,7 +78,7 @@ Esposito, Gianluca, Azhari, Atiqah. "Replication Data for: Parenting Experience 
 - the Separate-condition recording of participant SSC18M exists only as NIRx raw and is not converted.
 - some source raw-intensity samples are NaN and are kept as NaN.
 
-## Source data, code and quality checks (version 1.0.2)
+## Source data, code and quality checks (version 1.0.0)
 
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 16 outlier recordings.
@@ -97,3 +97,7 @@ Esposito, Gianluca, Azhari, Atiqah. "Replication Data for: Parenting Experience 
 ## Known issues
 
 - Paper/report check, participants.n: the paper states 54 (doi:10.1038/s41598-020-63596-2, page 6, paragraph 27); the deposited data show 46 (match note: 27 couples recorded; 24 couples in the final sample; the release converts 23 couples). The data were kept as released (raw data are the reference).
+
+## Omitted Auxiliary Scripts
+
+References to `code/processing/`, `code/qc/`, and `code/paper_match/` describe upstream/local helper scripts that are omitted from this BIDS release. Dataset version is `1.0.0` (matching `CHANGES` and `dataset_description.json`).
