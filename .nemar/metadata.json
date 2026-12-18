@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Parenting Experience Facilitates Couple’s Brain-to-Brain Synchrony",
-  "description": "This dataset contains fNIRS hyperscanning recordings from co-parenting couples who listened to infant and adult vocalisations either together or separately. It supports investigation of brain-to-brain synchrony and the effect of parenting experience on neural coupling between spouses. Recordings were collected with a NIRx NIRSport system and converted to BIDS-NIRS (SNIRF) format from the original public release.",
-  "methods_description": "Dual-brain fNIRS hyperscanning was performed with NIRx NIRSport devices (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz). Couples listened to infant and adult vocalisations and static noise in Together and Separate conditions. Original Homer .nirs recordings were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from co-parenting couples who listened to infant and adult vocalisations either together or separately. It supports investigation of how parenting experience and the physical presence of a spouse influence brain-to-brain synchrony. The data are a BIDS-NIRS (SNIRF) conversion of the public DR-NTU release, covering 46 participants and 91 recordings.",
+  "methods_description": "Couples were recorded with two NIRx NIRSport devices (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while listening to infant and adult vocalisations and static noise, in Together and Separate conditions. Homer .nirs raw intensity files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -98,7 +98,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "3fab4cc541d3eb385e82e1872691afadc5e82b15aafecd7efc9024135beadfdb"
+  "source_hash": "83081082d9a2ab465ae725699bb7570624902f958f39a763c284486c8357faec"
 }
