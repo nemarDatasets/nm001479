@@ -1,5 +1,5 @@
 {
-  "Name": "Replication Data for: Parenting Experience Facilitates Couple\u2019s Brain-to-Brain Synchrony",
+  "Name": "Replication Data for: Parenting Experience Facilitates Couple’s Brain-to-Brain Synchrony",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -35,5 +35,6 @@
     "Ministry of Education (MOE), ACR Tier 1",
     "Nanyang Technological University Start-Up Grant, Undergraduate Research Experience on Campus (URECA) programme"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.0",
+  "DatasetDOI": "10.82901/nemar.nm001479"
 }
