@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Parenting Experience Facilitates Couple’s Brain-to-Brain Synchrony",
-  "description": "This dataset contains fNIRS hyperscanning recordings from co-parenting couples who listened to infant and adult vocalisations either together or separately. It supports investigation of how parenting experience and the physical presence of a spouse influence brain-to-brain synchrony. The data are a BIDS-NIRS (SNIRF) conversion of the public DR-NTU release, covering 46 participants and 91 recordings.",
-  "methods_description": "Couples were recorded with two NIRx NIRSport devices (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while listening to infant and adult vocalisations and static noise, in Together and Separate conditions. Homer .nirs raw intensity files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from co-parenting couples who listened to infant and adult vocalisations either together or separately. It supports analysis of how parenting experience and the physical presence of a spouse affect brain-to-brain synchrony. The data are a BIDS-NIRS (SNIRF) conversion of a public DR-NTU release, covering 46 participants (23 couples) and 91 recordings.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport system at 7.8125 Hz using 760 and 850 nm wavelengths, with 8 sources and 7 detectors forming 20 channels. Couples listened to infant and adult vocalisations and static noise, either together or in separate conditions. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -101,5 +101,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "83081082d9a2ab465ae725699bb7570624902f958f39a763c284486c8357faec"
+  "source_hash": "2295a8e86e2675d595d70517530f7eee3861428cc7c64bb50a287b83f6d825b2"
 }
